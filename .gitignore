@@ -1,0 +1,15 @@
+.env
+.env.example
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.db-wal
+*.db-shm
+venv/
+.venv/
+customer_agent_venv/
+*.egg-info/
+dist/
+build/
+.DS_Store

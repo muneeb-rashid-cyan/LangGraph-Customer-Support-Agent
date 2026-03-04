@@ -1,0 +1,110 @@
+[
+  {
+    "id": "faq_001",
+    "category": "shipping",
+    "question": "How long does standard shipping take?",
+    "answer": "Standard shipping takes 5-7 business days within the continental US. Expedited shipping (2-3 business days) and overnight options are also available at checkout."
+  },
+  {
+    "id": "faq_002",
+    "category": "shipping",
+    "question": "Do you offer free shipping?",
+    "answer": "Yes! Orders over $50 qualify for free standard shipping. Members of our loyalty program receive free shipping on all orders regardless of amount."
+  },
+  {
+    "id": "faq_003",
+    "category": "shipping",
+    "question": "Do you ship internationally?",
+    "answer": "We currently ship to the US, Canada, UK, and Australia. International orders typically arrive in 10-14 business days. Additional customs fees may apply."
+  },
+  {
+    "id": "faq_004",
+    "category": "returns",
+    "question": "What is your return policy?",
+    "answer": "We accept returns within 30 days of delivery for unused items in original packaging. Sale items are final sale. To initiate a return, contact our support team with your order number."
+  },
+  {
+    "id": "faq_005",
+    "category": "returns",
+    "question": "How do I return a damaged or defective item?",
+    "answer": "If your item arrived damaged or defective, contact us within 7 days of delivery. We will provide a prepaid return label and send a replacement or full refund at no cost to you."
+  },
+  {
+    "id": "faq_006",
+    "category": "returns",
+    "question": "How long does a refund take to process?",
+    "answer": "Once we receive your return, refunds are processed within 3-5 business days. The funds typically appear on your statement within 5-10 business days depending on your bank."
+  },
+  {
+    "id": "faq_007",
+    "category": "orders",
+    "question": "Can I cancel or modify my order?",
+    "answer": "Orders can be cancelled or modified within 1 hour of placement. After that, the order enters our fulfillment process and cannot be changed. Contact support immediately if you need to make changes."
+  },
+  {
+    "id": "faq_008",
+    "category": "orders",
+    "question": "How do I track my order?",
+    "answer": "Once your order ships, you will receive a tracking email with a link to track your package. You can also log into your account and view order status under 'My Orders'."
+  },
+  {
+    "id": "faq_009",
+    "category": "orders",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, and Google Pay. All transactions are secured with 256-bit SSL encryption."
+  },
+  {
+    "id": "faq_010",
+    "category": "account",
+    "question": "How do I reset my password?",
+    "answer": "Click 'Forgot Password' on the login page and enter your email address. You will receive a password reset link within 5 minutes. Check your spam folder if you don't see it."
+  },
+  {
+    "id": "faq_011",
+    "category": "account",
+    "question": "Can I have multiple shipping addresses on my account?",
+    "answer": "Yes, you can save up to 10 shipping addresses in your account under 'Address Book'. You can select any saved address at checkout."
+  },
+  {
+    "id": "faq_012",
+    "category": "products",
+    "question": "Are your products covered by a warranty?",
+    "answer": "Most products come with a 1-year manufacturer warranty covering defects in materials and workmanship. Electronics carry a 2-year warranty. Warranty details are listed on each product page."
+  },
+  {
+    "id": "faq_013",
+    "category": "products",
+    "question": "How do I know if a product is in stock?",
+    "answer": "In-stock items show an 'Add to Cart' button. Out-of-stock items display 'Notify Me When Available' — enter your email to get an alert when the item is restocked."
+  },
+  {
+    "id": "faq_014",
+    "category": "promotions",
+    "question": "How do I apply a promo code?",
+    "answer": "Enter your promo code in the 'Discount Code' field during checkout. The discount will be applied to your order total. Only one promo code can be used per order."
+  },
+  {
+    "id": "faq_015",
+    "category": "promotions",
+    "question": "Do you have a loyalty or rewards program?",
+    "answer": "Yes! Our Rewards Program lets you earn 1 point per dollar spent. Every 100 points equals $1 off your next order. Members also get early access to sales and free shipping on all orders."
+  },
+  {
+    "id": "faq_016",
+    "category": "support",
+    "question": "How do I contact customer support?",
+    "answer": "Our support team is available Monday-Friday 9am-6pm EST via live chat, email (support@shop.example.com), or phone (1-800-SHOP-NOW). Average response time is under 2 hours."
+  },
+  {
+    "id": "faq_017",
+    "category": "support",
+    "question": "What should I do if I received the wrong item?",
+    "answer": "We apologize for the mix-up! Contact support within 48 hours with your order number and a photo of the item received. We will ship the correct item at no charge and provide a prepaid return label."
+  },
+  {
+    "id": "faq_018",
+    "category": "shipping",
+    "question": "Can I change my shipping address after placing an order?",
+    "answer": "Shipping address changes are possible within 1 hour of placing the order. After that, the order is locked for fulfillment. If the package has already shipped, you may be able to redirect it via the carrier's website."
+  }
+]
