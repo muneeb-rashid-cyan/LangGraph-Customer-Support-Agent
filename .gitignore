@@ -11,5 +11,5 @@ venv/
 customer_agent_venv/
 *.egg-info/
 dist/
-build/
 .DS_Store
+build/
